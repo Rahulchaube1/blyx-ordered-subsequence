@@ -1,0 +1,28 @@
+{
+  "name": "blyx-ordered-subsequence",
+  "displayName": "Ordered Subsequence for Blyx",
+  "publisher": "RahulChaube",
+  "version": "0.1.1",
+  "description": "Test whether a series of required events appears in order, allowing unrelated events in between.",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "icon": "icon.png",
+  "homepage": "https://nest.blyx-lang.space/packages/ordered_subsequence.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-ordered-subsequence.git"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets.json"
+      }
+    ]
+  }
+}

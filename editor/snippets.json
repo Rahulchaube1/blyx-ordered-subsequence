@@ -1,0 +1,12 @@
+{
+  "ordered_subsequence": {
+    "prefix": "ordered_subsequence",
+    "body": "ordered_subsequence(${1:stream}, ${2:required})",
+    "description": "Ordered Subsequence \u00b7 Test whether a series of required events appears in order, allowing unrelated events in between."
+  },
+  "Import ordered_subsequence": {
+    "prefix": "use_ordered_subsequence",
+    "body": "use vendor::ordered_subsequence::ordered_subsequence;",
+    "description": "Import the installed Ordered Subsequence module"
+  }
+}
