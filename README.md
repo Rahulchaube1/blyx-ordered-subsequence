@@ -6,6 +6,9 @@ Test whether a series of required events appears in order, allowing unrelated ev
 
 Sequence and table processing · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-ordered-subsequence](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-ordered-subsequence.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-ordered-subsequence)
+
 ## Function
 
 ```blyx
